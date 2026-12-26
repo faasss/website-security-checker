@@ -1,0 +1,1 @@
+{"dependencies":{"apify":"^4.0.0"},"description":"Check website security headers, TLS certificate expiry, redirects, server exposure and cookie flags. Passive checks only.","engines":{"node":">=22.15.0"},"license":"MIT","main":"src/main.js","name":"website-security-checker","scripts":{"start":"node src/main.js","test":"node test/test.js"},"type":"module","version":"1.0.0"}
