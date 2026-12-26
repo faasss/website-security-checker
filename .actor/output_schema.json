@@ -1,0 +1,1 @@
+{"actorSpecification":1,"properties":{"dataset":{"type":"string","title":"Results dataset","description":"Dataset with one security-check result per URL.","template":"{{links.apiDefaultDatasetUrl}}"}}}
